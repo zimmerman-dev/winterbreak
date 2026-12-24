@@ -21,6 +21,10 @@ public class GameWindow {
         // Local variables for background
         ImageIcon background = new ImageIcon("assets/backgrounds/street-1.png");
         JLabel backgroundLabel = new JLabel(background);
+
+        // Local variables for characters
+        ImageIcon character = new ImageIcon("assets/characters/characters000.png");
+        JLabel characterLabel = new JLabel(character);
         
         frame.add(backgroundLabel);
         frame.setSize(1280, 720);

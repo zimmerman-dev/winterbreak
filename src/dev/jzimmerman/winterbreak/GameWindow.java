@@ -3,6 +3,8 @@ package dev.jzimmerman.winterbreak;
 import javax.swing.JFrame;
 import javax.swing.ImageIcon;
 import javax.swing.JLabel;
+import java.awt.BorderLayout;
+
 /**
  * Displays the main application window for viewing the game.
  *
@@ -25,6 +27,10 @@ public class GameWindow {
         // Local variables for characters
         ImageIcon character = new ImageIcon("assets/characters/characters000.png");
         JLabel characterLabel = new JLabel(character);
+
+        // Map out assets in window
+        backgroundLabel.setLayout(new BorderLayout());
+        backgroundLabel.add(characterLabel, BorderLayout.WEST);
         
         frame.add(backgroundLabel);
         frame.setSize(1280, 720);

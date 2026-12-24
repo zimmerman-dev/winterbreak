@@ -1,15 +1,9 @@
-# Java Project Template
+# winterbreak
 
-After creating a repository from this template and cloning it, run: 
+Short description of what this project does.
 
-```sh
-./setup.sh <package/path>
-```
+- **Package:** `dev.jzimmerman.winterbreak`
+- **Source folder:** `src/dev/jzimmerman/winterbreak/`
+- **Template:** Initialized from `java-project-template`
 
-Test it immediately:
-
-```sh
-./compile.sh
-./run.sh Main
-```
-**Output:** `Hello from <package/path>`
+For compiling, running, external JARs, and Javadoc instructions, see [BUILDING.md](BUILDING.md).

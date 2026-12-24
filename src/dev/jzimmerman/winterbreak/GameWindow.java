@@ -1,6 +1,8 @@
 package dev.jzimmerman.winterbreak;
 
 import javax.swing.JFrame;
+import javax.swing.ImageIcon;
+import javax.swing.JLabel;
 /**
  * Displays the main application window for viewing the game.
  *
@@ -11,11 +13,22 @@ public class GameWindow {
     // Instantiate object reference variable
     private JFrame frame = new JFrame("Winterbreak");
 
+    /**
+     * Creates the main game window with default size, title, and background image.
+     */
     public GameWindow() {
+        
+        // Local variables for background
+        ImageIcon background = new ImageIcon("assets/backgrounds/street-1.png");
+        JLabel backgroundLabel = new JLabel(background);
+        
+        frame.add(backgroundLabel);
         frame.setSize(1280, 720);
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setVisible(true);
     }
+
+    
 	
 }
 

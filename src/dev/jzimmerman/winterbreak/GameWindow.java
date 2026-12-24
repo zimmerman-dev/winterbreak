@@ -25,16 +25,25 @@ public class GameWindow {
         JLabel backgroundLabel = new JLabel(background);
 
         // Local variables for characters
-        ImageIcon character = new ImageIcon("assets/characters/characters000.png");
-        JLabel characterLabel = new JLabel(character);
+        ImageIcon character1 = new ImageIcon("assets/characters/character000.png");
+        JLabel characterLabel1 = new JLabel(character1);
+        ImageIcon character2 = new ImageIcon("assets/characters/character001.png");
+        JLabel characterLabel2 = new JLabel(character2);
+
+        // Local variables for UI
+        ImageIcon dialoguePanel = new ImageIcon("assets/ui/dialogue-panel.png");
+        JLabel dialogueLabel = new JLabel(dialoguePanel);
 
         // Map out assets in window
         backgroundLabel.setLayout(new BorderLayout());
-        backgroundLabel.add(characterLabel, BorderLayout.WEST);
+        backgroundLabel.add(characterLabel1, BorderLayout.WEST);
+        backgroundLabel.add(characterLabel2, BorderLayout.EAST);
+        backgroundLabel.add(dialogueLabel, BorderLayout.CENTER);
         
         frame.add(backgroundLabel);
         frame.setSize(1280, 720);
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setResizable(false);
         frame.setVisible(true);
     }
 
